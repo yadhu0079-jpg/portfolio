@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Yadhu R | Portfolio</title>
+</head>
+<body>
+
+    <header>
+        <a href="#home" class="logo">Yadhu</a>
+
+        <nav id="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+            <button id="theme-toggle" aria-label="Toggle light and dark mode">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+            <div id="menu-icon" aria-label="Open menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== HOME ===== -->
+    <section class="home" id="home">
+        <div class="home-img">
+            <img src="profile.png" alt="Photo of Yadhu R">
+        </div>
+        <div class="home-content">
+            <h1>Hi, It's <span>Yadhu R</span></h1>
+            <h3 class="typing-text"> <span></span></h3>
+            <p>I'm an AI Engineering student who loves turning machine learning ideas and
+                clean code into projects people can actually use. Welcome to my corner of the internet.</p>
+            <div class="social-icons">
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="#" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <a href="#contact" class="btn">Hire me</a>
+        </div>
+        <a href="#about" class="scroll-down" aria-label="Scroll to About section">
+            <i class="fa-solid fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about" id="about">
+        <p class="eyebrow reveal">// 01. about-me</p>
+        <h2 class="section-title reveal">About Me</h2>
+
+        <div class="about-grid">
+            <div class="about-img reveal">
+            </div>
+
+            <div class="about-content reveal">
+                <h3>I turn ideas into interfaces people enjoy using.</h3>
+                <p>I'm an AI Engineering student with a focus on building accessible, responsive, and
+                    performant sites. I care about the details &mdash; the spacing, the motion, the
+                    little moments that make a product feel considered rather than assembled.</p>
+                <p>When I'm not shipping code, I'm usually learning a new framework, writing about
+                    what I've built, or sketching out the next side project.</p>
+
+                <div class="about-stats">
+                    <div class="stat-box">
+                        <h4><span class="counter" data-target="10">0</span>+</h4>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat-box">
+                        <h4><span class="counter" data-target="5">0</span>+</h4>
+                        <p>Months Experience</p>
+                    </div>
+                    <div class="stat-box">
+                        <h4><span class="counter" data-target="10">0</span>+</h4>
+                        <p>Happy Clients</p>
+                    </div>
+                </div>
+
+                <a href="#" class="btn">Download CV</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="skills" id="skills">
+        <p class="eyebrow reveal">// 02. skills</p>
+        <h2 class="section-title reveal">My Skills</h2>
+        <p class="section-subtitle reveal">Tools and technologies I use to bring projects to life.</p>
+
+        <div class="skills-container">
+            <div class="skills-box reveal">
+                <i class="fa-brands fa-html5"></i>
+                <h3>HTML5</h3>
+                <div class="bar" data-level="95"><span></span></div>
+                <p class="skill-percent">95%</p>
+            </div>
+            <div class="skills-box reveal">
+                <i class="fa-brands fa-css3-alt"></i>
+                <h3>CSS3</h3>
+                <div class="bar" data-level="90"><span></span></div>
+                <p class="skill-percent">90%</p>
+            </div>
+            <div class="skills-box reveal">
+                <i class="fa-brands fa-js"></i>
+                <h3>JavaScript</h3>
+                <div class="bar" data-level="85"><span></span></div>
+                <p class="skill-percent">85%</p>
+            </div>
+            <div class="skills-box reveal">
+                <i class="fa-brands fa-react"></i>
+                <h3>React</h3>
+                <div class="bar" data-level="80"><span></span></div>
+                <p class="skill-percent">80%</p>
+            </div>
+            <div class="skills-box reveal">
+                <i class="fa-brands fa-node-js"></i>
+                <h3>Node.js</h3>
+                <div class="bar" data-level="75"><span></span></div>
+                <p class="skill-percent">75%</p>
+            </div>
+            <div class="skills-box reveal">
+                <i class="fa-brands fa-git-alt"></i>
+                <h3>Git &amp; GitHub</h3>
+                <div class="bar" data-level="88"><span></span></div>
+                <p class="skill-percent">88%</p>
+            </div>
+            <div class="skills-box reveal">
+                <i class="fa-brands fa-figma"></i>
+                <h3>Figma</h3>
+                <div class="bar" data-level="70"><span></span></div>
+                <p class="skill-percent">70%</p>
+            </div>
+            <div class="skills-box reveal">
+                <i class="fa-brands fa-python"></i>
+                <h3>Python</h3>
+                <div class="bar" data-level="65"><span></span></div>
+                <p class="skill-percent">65%</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="projects" id="projects">
+        <p class="eyebrow reveal">// 03. projects</p>
+        <h2 class="section-title reveal">Featured Projects</h2>
+        <p class="section-subtitle reveal">A few things I've built recently.</p>
+
+        <div class="projects-container">
+
+            <div class="projects-box reveal">
+                <div class="project-img">
+                    <img src="movie.png" alt="Screenshot of the Movie app project">
+                </div>
+                <div class="project-info">
+                    <h3>Movie App</h3>
+                    <p>A movie discovery app for browsing trending titles, searching by
+                        name, and viewing ratings, overviews, and posters.</p>
+                    <div class="project-tags">
+                        <span>JavaScript</span><span>TMDB API</span><span>CSS</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://yadhu0079-jpg.github.io/Movie/" target="_blank" rel="noopener" class="proj-btn">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                        </a>
+                        <a href="https://github.com/yadhu0079-jpg/Movie" target="_blank" rel="noopener" class="proj-btn outline">
+                            <i class="fa-brands fa-github"></i> Code
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="projects-box reveal">
+                <div class="project-img">
+                    <img src="weather.png" alt="Screenshot of the Weather app project">
+                </div>
+                <div class="project-info">
+                    <h3>Weather App</h3>
+                    <p>A location-aware weather app with live conditions and an hourly
+                        forecast, powered by a public weather API.</p>
+                    <div class="project-tags">
+                        <span>JavaScript</span><span>API</span><span>CSS</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://yadhu0079-jpg.github.io/weather/" target="_blank" rel="noopener" class="proj-btn">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                        </a>
+                        <a href="https://github.com/yadhu0079-jpg/weather" target="_blank" rel="noopener" class="proj-btn outline">
+                            <i class="fa-brands fa-github"></i> Code
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="projects-box reveal">
+                <div class="project-img">
+                    <img src="youtube.png" alt="Screenshot of the YouTube Clone project">
+                </div>
+                <div class="project-info">
+                    <h3>YouTube Clone</h3>
+                    <p>A YouTube-style video browsing interface with a video grid,
+                        sidebar navigation, search, and a watch page layout.</p>
+                    <div class="project-tags">
+                        <span>React</span><span>YouTube API</span><span>Tailwind</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="http://youtube-cloneap.netlify.app/" target="_blank" rel="noopener" class="proj-btn">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                        </a>
+                        <a href="https://github.com/yadhu0079-jpg/youtube-clone" target="_blank" rel="noopener" class="proj-btn outline">
+                            <i class="fa-brands fa-github"></i> Code
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="projects-box reveal">
+                <div class="project-img">
+                    <img src="search.png" alt="Screenshot of the Search Engine project">
+                </div>
+                <div class="project-info">
+                    <h3>Search Engine</h3>
+                    <p>A lightweight search engine that queries an API and renders
+                        ranked results with a clean, distraction-free results page.</p>
+                    <div class="project-tags">
+                        <span>JavaScript</span><span>API</span><span>HTML/CSS</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://yadhu0079-jpg.github.io/search-engine/" target="_blank" rel="noopener" class="proj-btn">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                        </a>
+                        <a href="https://github.com/yadhu0079-jpg/search-engine" target="_blank" rel="noopener" class="proj-btn outline">
+                            <i class="fa-brands fa-github"></i> Code
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+        <p class="eyebrow reveal">// 04. contact</p>
+        <h2 class="section-title reveal">Get In Touch</h2>
+        <p class="section-subtitle reveal">Have a project in mind? I'd love to hear about it.</p>
+
+        <div class="contact-grid">
+            <div class="contact-info reveal">
+                <h3>Let's talk</h3>
+                <p>I'm currently open to freelance work and full-time opportunities.
+                    Reach out and I'll get back to you within a day or two.</p>
+
+                <div class="info-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>yadhu.r879@gmail.com</span>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>(+91)8303893056</span>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Remote &middot; Available worldwide</span>
+                </div>
+
+                <div class="social-icons">
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <form class="contact-form reveal" id="contactForm">
+                <div class="form-row">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                </div>
+                <input type="text" placeholder="Subject">
+                <textarea rows="6" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <a href="#home" class="logo">Yadhu</a>
+        <div class="social-icons">
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+        <p>&copy; 2026 Yadhu R. All Rights Reserved.</p>
+    </footer>
+
+    <button id="scrollTop" aria-label="Scroll to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <div id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
